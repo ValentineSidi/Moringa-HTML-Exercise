@@ -5,12 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Personal website of Valentine Sidi, a Software Engineering student in Nairobi">
   <title>Home | Valentine Sidi</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
+  <header id="main-header">
     <h1>Valentine Sidi</h1>
     <nav>
-      <ul>
+      <ul class="nav-list">
         <li><a href="index.html" aria-current="page">Home</a></li>
         <li><a href="about.html">About</a></li>
         <li><a href="contact.html">Contact</a></li>
@@ -19,34 +20,34 @@
   </header>
 
   <main>
-    <section>
-      <h2>Welcome to my portfolio!</h2>
+    <section id="welcome-section" class="card">
+      <h2 style="color: #0f766e;">Welcome to my portfolio!</h2>
       <p>Hello, my name is <strong>Valentine Sidi</strong>. I am a Software Engineering student in Moringa School, based in Nairobi. I am passionate about technology and programming, and constantly seeking to improve my skills and knowledge in the field. I am also interested in <abbr title="Artificial Intelligence">AI</abbr> engineering and in building technology that solves <em>real</em> Kenyan and African problems. This website serves as a platform to showcase my projects, achievements, and experiences as I continue my journey in the world of Software Engineering. Feel free to explore my portfolio and learn more about me!</p>
       
-      <figure>
+      <figure class="profile-figure">
         <img src="images/Profile.jpeg" alt="Portrait of Valentine Sidi" width="300">
         <figcaption>Valentine Sidi, Software Engineering Student</figcaption>
       </figure>
     </section>
 
-    <section>
+    <section class="card">
       <article>
         <h2>Starting my Software Engineering journey</h2>
-        <p>Published on <time datetime="2026-12-14">14 December 2026</time></p>
+        <p class="meta-date">Published on <time datetime="2026-12-14">14 December 2026</time></p>
         <p>I am beginning to learn front-end development skills, one step at a time, and this website is a place to share my progress.</p>
       </article>
     </section>
 
-    <aside>
+    <aside class="card quote-box">
       <h2>A saying I like</h2>
       <blockquote>
-        <p>If you want to go fast, go alone. If you want to go far, go together.</p>
+        <p>"If you want to go fast, go alone. If you want to go far, go together."</p>
       </blockquote>
       <p>Often described as an African Proverb.</p>
     </aside>
   </main>
 
-  <footer>
+  <footer id="main-footer">
     <p><small>&copy; <time datetime="2026">2026</time> Valentine Sidi. All rights reserved.</small></p>
   </footer>
 </body>
