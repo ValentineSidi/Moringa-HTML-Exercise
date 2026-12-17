@@ -5,27 +5,30 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Personal website of Valentine Sidi, a Software Engineering student in Nairobi">
   <title>Home | Valentine Sidi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header id="main-header">
-    <a class="brand" href="index.html">Valentine Sidi<span>Portfolio</span></a>
+    <a class="brand" href="#home">Valentine Sidi<span>Portfolio</span></a>
     <nav aria-label="Main navigation">
       <ul class="nav-list">
-        <li><a href="index.html" aria-current="page">Home</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="contact.html">Contact</a></li>
+        <li><a href="#home" aria-current="page">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
   </header>
 
   <main class="home-main">
-    <section id="welcome-section" class="hero-card">
+    <section id="home" class="hero-card">
       <div class="hero-copy">
         <p class="eyebrow">Software engineering student · Nairobi, Kenya</p>
-        <h1>Building thoughtful technology for <span>real life.</span></h1>
+        <h1>Building thoughtful technology for <span class="typing-highlight">real life.</span></h1>
         <p>Hello, I'm <strong>Valentine Sidi</strong>. I'm studying Software Engineering at Moringa School and exploring how technology can solve real Kenyan and African problems. I'm especially interested in <abbr title="Artificial Intelligence">AI</abbr>, creative ideas, and learning by building.</p>
-        <a class="button-link" href="about.html">A little more about me <span class="button-arrow" aria-hidden="true">→</span></a>
+        <a class="button-link" href="#about">A little more about me</a>
       </div>
       <figure class="profile-figure">
         <div class="portrait-frame">
@@ -36,14 +39,14 @@
     </section>
 
     <div class="content-grid">
-      <section class="card journey-card">
+      <section class="card journey-card scroll-reveal">
         <p class="eyebrow">The journey so far</p>
         <h2>One step, one project, one lesson at a time.</h2>
         <p>I am beginning to grow my front-end development skills and sharing what I learn along the way. This portfolio is a home for my projects, progress, and ideas.</p>
         <p class="meta-date">Published <time datetime="2026-12-14">14 December 2026</time></p>
       </section>
 
-      <aside class="card quote-box">
+      <aside class="card quote-box scroll-reveal">
         <p class="eyebrow">A thought I return to</p>
         <blockquote>
           <p>“If you want to go fast, go alone. If you want to go far, go together.”</p>
@@ -60,44 +63,175 @@
         </div>
       </div>
       <div class="interest-grid">
-        <article class="interest-card interest-web">
+        <article class="interest-card interest-web scroll-reveal">
           <h3>Making for the web</h3>
           <p>Turning ideas into clear, welcoming digital experiences while sharpening my front-end skills.</p>
-          <span class="interest-tag">HTML · CSS · JavaScript</span>
         </article>
-        <article class="interest-card interest-ai">
+        <article class="interest-card interest-ai scroll-reveal">
           <h3>AI with purpose</h3>
           <p>Exploring how artificial intelligence can help people and solve meaningful everyday challenges.</p>
-          <span class="interest-tag">Ideas · Possibilities</span>
         </article>
-        <article class="interest-card interest-culture">
+        <article class="interest-card interest-culture scroll-reveal">
           <h3>Culture meets technology</h3>
           <p>Interested in ways digital tools can celebrate and preserve African stories and heritage.</p>
-          <span class="interest-tag">Creativity · Community</span>
         </article>
       </div>
     </section>
 
-    <section class="learning-card" aria-labelledby="learning-title">
+    <section class="about-main" id="about" aria-label="About">
+      <section class="skills-showcase scroll-reveal" id="skills-showcase" aria-labelledby="skills-title">
+        <h2 id="skills-title">My skills</h2>
+        <ul class="skills-list" id="skills-list" aria-label="Skills">
+          <li class="skill-chip"><span>HTML</span><small>Intermediate</small></li>
+          <li class="skill-chip"><span>CSS</span><small>Intermediate</small></li>
+          <li class="skill-chip"><span>JavaScript</span><small>Intermediate</small></li>
+          <li class="skill-chip"><span>TypeScript</span><small>Intermediate</small></li>
+          <li class="skill-chip"><span>Python</span><small>Intermediate</small></li>
+          <li class="skill-chip"><span>React</span><small>Intermediate</small></li>
+          <li class="skill-chip"><span>Node.js</span><small>Intermediate</small></li>
+        </ul>
+      </section>
+
+      <section class="projects-section scroll-reveal" aria-labelledby="projects-title">
+        <p class="eyebrow">Projects</p>
+        <h2 id="projects-title">Selected project</h2>
+        <article class="project-card">
+          <img class="project-preview" src="images/mistredelume-preview.png" alt="Preview of the Mistre de Lume homepage" loading="lazy">
+          <div class="project-info">
+            <p class="project-type">Website</p>
+            <h3>Mistredelume</h3>
+            <p>Explore the project website.</p>
+          </div>
+          <a class="project-link" href="https://mistredelume.co.ke" target="_blank" rel="noopener noreferrer">
+            Visit mistredelume.co.ke
+          </a>
+        </article>
+      </section>
+
+      <div class="about-grid">
+        <section class="about-card scroll-reveal">
+          <p class="eyebrow">Away from the editor</p>
+          <h2>Things I enjoy</h2>
+          <ul class="about-list">
+            <li>Joining hackathons and coding challenges, including <abbr title="Capture The Flag">CTF</abbr> competitions</li>
+            <li>Following online tech creators and culture</li>
+            <li>Exploring African cultural preservation</li>
+            <li>Reading about technology and innovation</li>
+          </ul>
+        </section>
+
+        <section class="about-card goals-card scroll-reveal">
+          <p class="eyebrow">Looking ahead</p>
+          <h2>What I'm working towards</h2>
+          <ul class="about-list">
+            <li>Growing into a software engineer who builds useful, thoughtful solutions</li>
+            <li>Sharing what I learn and supporting other aspiring developers</li>
+            <li>Creating technology with a positive impact in African communities</li>
+            <li>Staying curious and building strong engineering habits</li>
+          </ul>
+        </section>
+      </div>
+
+      <details class="learning-details scroll-reveal">
+        <summary>What am I learning right now?</summary>
+        <p>I'm learning API development and integration, along with front-end topics like state management and performance. I'm also exploring cloud computing and DevOps to understand how software gets deployed and scaled.</p>
+      </details>
+    </section>
+
+    <section class="learning-card scroll-reveal" aria-labelledby="learning-title">
       <div>
         <p class="eyebrow">Currently exploring</p>
         <h2 id="learning-title">Always room for one more lesson.</h2>
         <p>Right now, I'm building a stronger foundation in API development and front-end engineering, while discovering how cloud and DevOps help bring software to life.</p>
       </div>
-      <a class="button-link" href="about.html">See my skills <span class="button-arrow" aria-hidden="true">→</span></a>
+      <a class="button-link" href="#about">See my skills</a>
     </section>
 
-    <section class="contact-banner" aria-labelledby="contact-banner-title">
+    <section class="contact-banner scroll-reveal" aria-labelledby="contact-banner-title">
       <div>
         <p class="eyebrow">Have an idea in mind?</p>
         <h2 id="contact-banner-title">Good things grow when we connect.</h2>
       </div>
-      <a class="contact-link" href="contact.html">Let's talk <span class="button-arrow" aria-hidden="true">→</span></a>
+      <a class="contact-link" href="#contact">Let's talk</a>
+    </section>
+
+    <section class="contact-main" id="contact" aria-labelledby="contact-title">
+      <section class="contact-intro scroll-reveal">
+        <p class="eyebrow">Say hello</p>
+        <h2 id="contact-title">Let's make something meaningful.</h2>
+        <p>Have a question, a project idea, or want to team up for a hackathon? Send me a note.</p>
+      </section>
+
+      <div class="contact-layout">
+        <section class="contact-form-card scroll-reveal" aria-labelledby="message-title">
+          <p class="eyebrow">Your message</p>
+          <h2 id="message-title">Tell me what's on your mind.</h2>
+          <form class="contact-form" action="mailto:valentinesidi1@gmail.com" method="post" enctype="text/plain">
+            <div class="form-field">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" autocomplete="name" required>
+            </div>
+            <div class="form-field">
+              <label for="email">Email address</label>
+              <input type="email" id="email" name="email" autocomplete="email" required>
+            </div>
+            <div class="form-field">
+              <label for="subject">What would you like to talk about?</label>
+              <select id="subject" name="subject" required>
+                <option value="">Choose a topic</option>
+                <option value="general">A general question</option>
+                <option value="collaboration">A collaboration</option>
+                <option value="hackathon">A hackathon team-up</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="6" required></textarea>
+            </div>
+            <button class="send-button" type="submit">Send message</button>
+          </form>
+        </section>
+
+        <aside class="contact-details-card scroll-reveal">
+          <p class="eyebrow">Find me here</p>
+          <h2>Good conversations start with a hello.</h2>
+          <div class="contact-detail">
+            <span class="detail-label">Email</span>
+            <a href="mailto:valentinesidi1@gmail.com">valentinesidi1@gmail.com</a>
+          </div>
+          <div class="contact-detail">
+            <span class="detail-label">Based in</span>
+            <p>Nairobi, Kenya</p>
+          </div>
+          <div class="contact-note">
+            <p>Curious about an idea? I'm always happy to learn what you're working on.</p>
+          </div>
+        </aside>
+      </div>
     </section>
   </main>
 
   <footer id="main-footer">
     <p><small>&copy; <time datetime="2026">2026</time> Valentine Sidi. All rights reserved.</small></p>
   </footer>
+  <script>
+    const revealItems = document.querySelectorAll(".scroll-reveal");
+    const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    if (revealItems.length && !prefersReducedMotion && "IntersectionObserver" in window) {
+      document.body.classList.add("scroll-reveal-ready");
+
+      const revealObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.15, rootMargin: "0px 0px -32px 0px" });
+
+      revealItems.forEach((item) => revealObserver.observe(item));
+    }
+  </script>
 </body>
 </html>

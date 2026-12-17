@@ -20,6 +20,15 @@
   --radius-pill: 999px;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
+#about,
+#contact {
+  scroll-margin-top: 24px;
+}
+
 * {
   box-sizing: border-box;
 }
@@ -53,14 +62,17 @@ body > header {
   display: grid;
   gap: 2px;
   color: var(--ink);
-  font-size: 1.2rem;
-  font-weight: 750;
-  letter-spacing: -0.03em;
+  font-family: "Dancing Script", "URW Chancery L", "Segoe Script", cursive;
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: normal;
+  line-height: 1;
   text-decoration: none;
 }
 
 .brand span {
   color: var(--muted);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
   font-size: 0.7rem;
   font-weight: 600;
   letter-spacing: 0.13em;
@@ -164,7 +176,23 @@ main {
 }
 
 .hero-card h1 span {
+  display: inline-block;
+  border-right: 0.07em solid currentColor;
   color: var(--lava-smoothie);
+  animation: typewriter-loop 5s steps(10, end) infinite;
+  clip-path: inset(0 100% 0 0);
+}
+
+@keyframes typewriter-loop {
+  0%, 12% {
+    clip-path: inset(0 100% 0 0);
+  }
+  48%, 68% {
+    clip-path: inset(0 0 0 0);
+  }
+  100% {
+    clip-path: inset(0 100% 0 0);
+  }
 }
 
 .hero-copy > p:not(.eyebrow) {
@@ -180,7 +208,6 @@ main {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 10px;
   margin-top: 12px;
   padding: 13px 19px;
   border-radius: var(--radius-control);
@@ -195,18 +222,6 @@ main {
 .button-link:hover {
   transform: translateY(-2px);
   background: var(--posh-red);
-}
-
-.button-arrow {
-  display: inline-grid;
-  width: 2.7rem;
-  height: 2.7rem;
-  flex: 0 0 auto;
-  align-self: center;
-  justify-self: center;
-  place-items: center;
-  font-size: 2.5rem;
-  line-height: 1;
 }
 
 .profile-figure {
@@ -321,6 +336,26 @@ nav a:focus-visible,
   gap: 18px;
 }
 
+body.scroll-reveal-ready .scroll-reveal {
+  opacity: 0;
+  transform: translateY(22px);
+  transition: opacity 550ms ease, transform 550ms ease;
+}
+
+body.scroll-reveal-ready .scroll-reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.content-grid > .scroll-reveal:nth-child(2),
+.interest-grid > .scroll-reveal:nth-child(2) {
+  transition-delay: 100ms;
+}
+
+.interest-grid > .scroll-reveal:nth-child(3) {
+  transition-delay: 200ms;
+}
+
 .interest-card {
   position: relative;
   display: flex;
@@ -363,17 +398,6 @@ nav a:focus-visible,
   opacity: 0.9;
   font-size: 0.93rem;
   line-height: 1.65;
-}
-
-.interest-tag {
-  margin-top: auto;
-  padding: 7px 10px;
-  border: 1px solid currentColor;
-  border-radius: var(--radius-pill);
-  color: currentColor;
-  font-size: 0.72rem;
-  font-weight: 650;
-  opacity: 0.9;
 }
 
 .learning-card {
@@ -428,10 +452,8 @@ nav a:focus-visible,
 
 .contact-link {
   display: inline-flex;
-  flex: 0 0 auto;
   align-items: center;
   justify-content: center;
-  gap: 10px;
   padding: 13px 18px;
   border-radius: var(--radius-pill);
   background: var(--lava-smoothie);
@@ -453,7 +475,8 @@ nav a:focus-visible,
   gap: 24px;
 }
 
-.contact-intro h1 {
+.contact-intro h1,
+.contact-intro h2 {
   margin: 0 0 12px;
   color: var(--ink);
   font-size: clamp(2.4rem, 5vw, 4rem);
@@ -504,7 +527,8 @@ nav a:focus-visible,
   list-style: none;
 }
 
-.skills-showcase h1 {
+.skills-showcase h1,
+.skills-showcase h2 {
   margin: 0 0 14px;
   color: #fafbf7;
   font-size: clamp(1.7rem, 3vw, 2.3rem);
@@ -629,7 +653,6 @@ nav a:focus-visible,
   flex: 0 0 auto;
   align-items: center;
   justify-content: center;
-  gap: 14px;
   padding: 14px 17px;
   border-radius: var(--radius-control);
   background: var(--lava-smoothie);
@@ -790,7 +813,7 @@ nav a:focus-visible,
   min-height: 51px;
   align-items: center;
   justify-content: center;
-  gap: 16px;
+
   margin-top: 4px;
   padding: 11px 15px 11px 19px;
   border: 0;
@@ -979,5 +1002,17 @@ footer p {
     animation: none;
     opacity: 1;
     transform: none;
+  }
+
+  .hero-card h1 span {
+    animation: none;
+    border-right: 0;
+    clip-path: none;
+  }
+
+  body.scroll-reveal-ready .scroll-reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
   }
 }
