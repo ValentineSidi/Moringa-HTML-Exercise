@@ -1,66 +1,81 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Personal website of Valentine Sidi, a Computer Science student in Nairobi.">
-    <title>Contact | Valentine Sidi</title>
-    <link rel="stylesheet" href="style.css">
-    <style>
-        main h2 {
-            color: #0f766e;
-            text-transform: uppercase;
-            letter-spacing: 0.5px;
-        }
-        main p {
-            line-height: 1.8;
-            color: #1e293b;
-        }
-    </style>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Valentine Sidi about projects and collaboration">
+  <title>Contact | Valentine Sidi</title>
+  <link rel="stylesheet" href="style.css">
 </head>
-  </head>
-  <body>
-    <header>
-      <h1>Valentine Sidi</h1>
-      <nav>
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="contact.html" aria-current="page">Contact</a></li>
-        </ul>
-      </nav>
-    </header>
-    <main>
-      <section>
-        <h2>Send me a message</h2>
-        <form action="mailto:your.email@example.com" method="post" enctype="text/plain">
-          <p><label for="name">Name</label><br>
-          <input type="text" id="name" name="name" autocomplete="name" required></p>
-          <p><label for="email">Email</label><br>
-          <input type="email" id="email" name="email" autocomplete="email" required></p>
-          <p><label for="subject">Subject</label><br>
-          <select id="subject" name="subject" required>
-            <option value="">Choose a subject</option>
-            <option value="general">General enquiry</option>
-            <option value="collaboration">Collaboration</option>
-            <option value="hackathon">Hackathon team-up</option>
-          </select></p>
-          <p><label for="message">Message</label><br>
-          <textarea id="message" name="message" rows="6" cols="40" required></textarea></p>
-          <p><button type="submit">Send</button></p>
+<body>
+  <header id="main-header">
+    <a class="brand" href="index.html">Valentine Sidi<span>Portfolio</span></a>
+    <nav aria-label="Main navigation">
+      <ul class="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="contact-main">
+    <section class="contact-intro">
+      <p class="eyebrow">Say hello</p>
+      <h1>Let's make something meaningful.</h1>
+      <p>Have a question, a project idea, or want to team up for a hackathon? Send me a note.</p>
+    </section>
+
+    <div class="contact-layout">
+      <section class="contact-form-card" aria-labelledby="message-title">
+        <p class="eyebrow">Your message</p>
+        <h2 id="message-title">Tell me what's on your mind.</h2>
+        <form class="contact-form" action="mailto:valentinesidi1@gmail.com" method="post" enctype="text/plain">
+          <div class="form-field">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" autocomplete="name" required>
+          </div>
+          <div class="form-field">
+            <label for="email">Email address</label>
+            <input type="email" id="email" name="email" autocomplete="email" required>
+          </div>
+          <div class="form-field">
+            <label for="subject">What would you like to talk about?</label>
+            <select id="subject" name="subject" required>
+              <option value="">Choose a topic</option>
+              <option value="general">A general question</option>
+              <option value="collaboration">A collaboration</option>
+              <option value="hackathon">A hackathon team-up</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="6" required></textarea>
+          </div>
+          <button class="send-button" type="submit">Send message <span class="button-arrow" aria-hidden="true">→</span></button>
         </form>
       </section>
-      <section>
-        <h2>Contact details</h2>
-        <address>
-          Valentine Sidi<br>
-          Nairobi, Kenya<br>
+
+      <aside class="contact-details-card">
+        <p class="eyebrow">Find me here</p>
+        <h2>Good conversations start with a hello.</h2>
+        <div class="contact-detail">
+          <span class="detail-label">Email</span>
           <a href="mailto:valentinesidi1@gmail.com">valentinesidi1@gmail.com</a>
-        </address>
-      </section>
-    </main>
-    <footer>
-      <p><small>&copy; <time datetime="2026">2026</time> Valentine Sidi. All rights reserved.</small></p>
-    </footer>
-  </body>
+        </div>
+        <div class="contact-detail">
+          <span class="detail-label">Based in</span>
+          <p>Nairobi, Kenya</p>
+        </div>
+        <div class="contact-note">
+          <p>Curious about an idea? I'm always happy to learn what you're working on.</p>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer id="main-footer">
+    <p><small>&copy; <time datetime="2026">2026</time> Valentine Sidi. All rights reserved.</small></p>
+  </footer>
+</body>
 </html>

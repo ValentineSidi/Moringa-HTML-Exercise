@@ -9,8 +9,8 @@
 </head>
 <body>
   <header id="main-header">
-    <h1>Valentine Sidi</h1>
-    <nav>
+    <a class="brand" href="index.html">Valentine Sidi<span>Portfolio</span></a>
+    <nav aria-label="Main navigation">
       <ul class="nav-list">
         <li><a href="index.html" aria-current="page">Home</a></li>
         <li><a href="about.html">About</a></li>
@@ -19,32 +19,81 @@
     </nav>
   </header>
 
-  <main>
-    <section id="welcome-section" class="card">
-      <h2 style="color: #0f766e;">Welcome to my portfolio!</h2>
-      <p>Hello, my name is <strong>Valentine Sidi</strong>. I am a Software Engineering student in Moringa School, based in Nairobi. I am passionate about technology and programming, and constantly seeking to improve my skills and knowledge in the field. I am also interested in <abbr title="Artificial Intelligence">AI</abbr> engineering and in building technology that solves <em>real</em> Kenyan and African problems. This website serves as a platform to showcase my projects, achievements, and experiences as I continue my journey in the world of Software Engineering. Feel free to explore my portfolio and learn more about me!</p>
-      
+  <main class="home-main">
+    <section id="welcome-section" class="hero-card">
+      <div class="hero-copy">
+        <p class="eyebrow">Software engineering student · Nairobi, Kenya</p>
+        <h1>Building thoughtful technology for <span>real life.</span></h1>
+        <p>Hello, I'm <strong>Valentine Sidi</strong>. I'm studying Software Engineering at Moringa School and exploring how technology can solve real Kenyan and African problems. I'm especially interested in <abbr title="Artificial Intelligence">AI</abbr>, creative ideas, and learning by building.</p>
+        <a class="button-link" href="about.html">A little more about me <span class="button-arrow" aria-hidden="true">→</span></a>
+      </div>
       <figure class="profile-figure">
-        <img src="images/Profile.jpeg" alt="Portrait of Valentine Sidi" width="300">
-        <figcaption>Valentine Sidi, Software Engineering Student</figcaption>
+        <div class="portrait-frame">
+          <img src="images/Profile.jpeg" alt="Portrait of Valentine Sidi" width="300">
+        </div>
+        <figcaption>Curious mind, always learning.</figcaption>
       </figure>
     </section>
 
-    <section class="card">
-      <article>
-        <h2>Starting my Software Engineering journey</h2>
-        <p class="meta-date">Published on <time datetime="2026-12-14">14 December 2026</time></p>
-        <p>I am beginning to learn front-end development skills, one step at a time, and this website is a place to share my progress.</p>
-      </article>
+    <div class="content-grid">
+      <section class="card journey-card">
+        <p class="eyebrow">The journey so far</p>
+        <h2>One step, one project, one lesson at a time.</h2>
+        <p>I am beginning to grow my front-end development skills and sharing what I learn along the way. This portfolio is a home for my projects, progress, and ideas.</p>
+        <p class="meta-date">Published <time datetime="2026-12-14">14 December 2026</time></p>
+      </section>
+
+      <aside class="card quote-box">
+        <p class="eyebrow">A thought I return to</p>
+        <blockquote>
+          <p>“If you want to go fast, go alone. If you want to go far, go together.”</p>
+        </blockquote>
+        <p>Often described as an African proverb.</p>
+      </aside>
+    </div>
+
+    <section class="interests-section" aria-labelledby="interests-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Curiosity in action</p>
+          <h2 id="interests-title">Things that spark my imagination.</h2>
+        </div>
+      </div>
+      <div class="interest-grid">
+        <article class="interest-card interest-web">
+          <h3>Making for the web</h3>
+          <p>Turning ideas into clear, welcoming digital experiences while sharpening my front-end skills.</p>
+          <span class="interest-tag">HTML · CSS · JavaScript</span>
+        </article>
+        <article class="interest-card interest-ai">
+          <h3>AI with purpose</h3>
+          <p>Exploring how artificial intelligence can help people and solve meaningful everyday challenges.</p>
+          <span class="interest-tag">Ideas · Possibilities</span>
+        </article>
+        <article class="interest-card interest-culture">
+          <h3>Culture meets technology</h3>
+          <p>Interested in ways digital tools can celebrate and preserve African stories and heritage.</p>
+          <span class="interest-tag">Creativity · Community</span>
+        </article>
+      </div>
     </section>
 
-    <aside class="card quote-box">
-      <h2>A saying I like</h2>
-      <blockquote>
-        <p>"If you want to go fast, go alone. If you want to go far, go together."</p>
-      </blockquote>
-      <p>Often described as an African Proverb.</p>
-    </aside>
+    <section class="learning-card" aria-labelledby="learning-title">
+      <div>
+        <p class="eyebrow">Currently exploring</p>
+        <h2 id="learning-title">Always room for one more lesson.</h2>
+        <p>Right now, I'm building a stronger foundation in API development and front-end engineering, while discovering how cloud and DevOps help bring software to life.</p>
+      </div>
+      <a class="button-link" href="about.html">See my skills <span class="button-arrow" aria-hidden="true">→</span></a>
+    </section>
+
+    <section class="contact-banner" aria-labelledby="contact-banner-title">
+      <div>
+        <p class="eyebrow">Have an idea in mind?</p>
+        <h2 id="contact-banner-title">Good things grow when we connect.</h2>
+      </div>
+      <a class="contact-link" href="contact.html">Let's talk <span class="button-arrow" aria-hidden="true">→</span></a>
+    </section>
   </main>
 
   <footer id="main-footer">

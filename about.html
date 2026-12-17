@@ -1,87 +1,87 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Personal website of Valentine Sidi, a Software Engineering student">
-    <title>About | Valentine Sidi</title>
-    <link rel="stylesheet" href="style.css">
-    <style>
-        main h2 {
-            color: #0f766e;
-            text-transform: uppercase;
-            letter-spacing: 0.5px;
-        }
-        main p {
-            line-height: 1.8;
-            color: #1e293b;
-        }
-    </style>
-</head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Valentine Sidi's skills, interests, and learning journey">
+  <title>About | Valentine Sidi</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <h1>Valentine Sidi</h1>
-        <nav>
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html" aria-current="page">About</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
+  <header id="main-header">
+    <a class="brand" href="index.html">Valentine Sidi<span>Portfolio</span></a>
+    <nav aria-label="Main navigation">
+      <ul class="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" aria-current="page">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
 
-    <main>
-        <section>
-            <h2>My Hobbies</h2>
-            <ul>
-                <li>Joining hackathons and coding challenges like <abbr title="Capture The Flag">CTF</abbr> competitions</li>
-                <li>Following online tech creators and culture</li>
-                <li>Exploring African cultural preservation</li>
-                <li>Reading books on technology and innovation</li>
-            </ul>
-        </section>
+  <main class="about-main">
+    <section class="skills-showcase" id="skills-showcase" aria-labelledby="skills-title">
+      <h1 id="skills-title">My skills</h1>
+      <ul class="skills-list" id="skills-list" aria-label="Skills">
+        <li class="skill-chip"><span>HTML</span><small>Intermediate</small></li>
+        <li class="skill-chip"><span>CSS</span><small>Intermediate</small></li>
+        <li class="skill-chip"><span>JavaScript</span><small>Intermediate</small></li>
+        <li class="skill-chip"><span>TypeScript</span><small>Intermediate</small></li>
+        <li class="skill-chip"><span>Python</span><small>Intermediate</small></li>
+        <li class="skill-chip"><span>React</span><small>Intermediate</small></li>
+        <li class="skill-chip"><span>Node.js</span><small>Intermediate</small></li>
+      </ul>
+    </section>
 
-        <section>
-            <h2>My Goals</h2>
-            <ol>
-                <li>To become a proficient software engineer, capable of developing innovative solutions that address real-world problems.</li>
-                <li>To contribute to the tech community by sharing my knowledge and experiences, and by mentoring aspiring developers.</li>
-                <li>To work on projects that have a positive impact on society, particularly in the African context.</li>
-                <li>To continuously learn and grow as a developer, staying up-to-date with the latest technologies and best practices.</li>
-            </ol>
-        </section>
+    <section class="projects-section" aria-labelledby="projects-title">
+      <p class="eyebrow">Projects</p>
+      <h2 id="projects-title">Selected project</h2>
+      <article class="project-card">
+        <img class="project-preview" src="images/mistredelume-preview.png" alt="Preview of the Mistre de Lume homepage" loading="lazy">
+        <div class="project-info">
+          <p class="project-type">Website</p>
+          <h3>Mistredelume</h3>
+          <p>Explore the project website.</p>
+        </div>
+        <a class="project-link" href="https://mistredelume.co.ke" target="_blank" rel="noopener noreferrer">
+          Visit mistredelume.co.ke <span class="button-arrow" aria-hidden="true">→</span>
+        </a>
+      </article>
+    </section>
 
-        <section>
-            <h2>My Skills</h2>
-            <table>
-                <caption>Skills and current level</caption>
-                <thead>
-                    <tr>
-                        <th scope="col">Skill</th>
-                        <th scope="col">Level</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr><td><abbr title="HyperText Markup Language">HTML</abbr></td><td>Intermediate</td></tr>
-                    <tr><td>TypeScript</td><td>Intermediate</td></tr>
-                    <tr><td>Python</td><td>Intermediate</td></tr>
-                    <tr><td>JavaScript</td><td>Intermediate</td></tr>
-                    <tr><td>CSS</td><td>Intermediate</td></tr>
-                    <tr><td>React</td><td>Intermediate</td></tr>
-                    <tr><td>Node.js</td><td>Intermediate</td></tr>
-                </tbody>
-            </table>
-        </section>
+    <div class="about-grid">
+      <section class="about-card">
+        <p class="eyebrow">Away from the editor</p>
+        <h2>Things I enjoy</h2>
+        <ul class="about-list">
+          <li>Joining hackathons and coding challenges, including <abbr title="Capture The Flag">CTF</abbr> competitions</li>
+          <li>Following online tech creators and culture</li>
+          <li>Exploring African cultural preservation</li>
+          <li>Reading about technology and innovation</li>
+        </ul>
+      </section>
 
-        <details>
-            <summary>What am I learning right now?</summary>
-            <p>I am currently learning about <abbr title="Application Programming Interface">API</abbr> development and integration, as well as advanced topics in front-end development, such as state management and performance optimization. I am also exploring cloud computing and DevOps practices to enhance my understanding of software deployment and scalability of secure systems.</p>
-        </details>
-    </main>
+      <section class="about-card goals-card">
+        <p class="eyebrow">Looking ahead</p>
+        <h2>What I'm working towards</h2>
+        <ul class="about-list">
+          <li>Growing into a software engineer who builds useful, thoughtful solutions</li>
+          <li>Sharing what I learn and supporting other aspiring developers</li>
+          <li>Creating technology with a positive impact in African communities</li>
+          <li>Staying curious and building strong engineering habits</li>
+        </ul>
+      </section>
+    </div>
 
-    <footer>
-        <p><small>&copy; <time datetime="2026">2026</time> Valentine Sidi. All rights reserved.</small></p>
-    </footer>
+    <details class="learning-details">
+      <summary>What am I learning right now?</summary>
+      <p>I'm learning API development and integration, along with front-end topics like state management and performance. I'm also exploring cloud computing and DevOps to understand how software gets deployed and scaled.</p>
+    </details>
+  </main>
+
+  <footer id="main-footer">
+    <p><small>&copy; <time datetime="2026">2026</time> Valentine Sidi. All rights reserved.</small></p>
+  </footer>
+
 </body>
 </html>
